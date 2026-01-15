@@ -6,8 +6,10 @@
 
 @layer base {
   body {
-    @apply bg-dark-300 text-white font-sans antialiased;
+    @apply text-white font-sans antialiased;
     overflow-x: hidden;
+    background: linear-gradient(135deg, #020408 0%, #0a0e1a 40%, #06080f 70%, #020408 100%);
+    background-attachment: fixed;
   }
 
   html {

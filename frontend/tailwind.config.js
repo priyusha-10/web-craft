@@ -8,37 +8,32 @@ export default {
     extend: {
       colors: {
         primary: {
-          50: '#fffbeb',
-          100: '#fef3c7',
-          200: '#fde68a',
-          300: '#fcd34d',
-          400: '#fbbf24',
-          500: '#f59e0b',
-          600: '#d97706',
-          700: '#b45309',
-          800: '#92400e',
-          900: '#78350f',
+          50: '#f0fdff',
+          100: '#ccfbff',
+          200: '#99f6ff',
+          300: '#5eebff',
+          400: '#06b6d4',  // Electric Cyan
+          500: '#0891b2',
+          600: '#0e7490',
+          700: '#155e75',
+          800: '#164e63',
+          900: '#083344',
         },
-        gold: {
-          DEFAULT: '#D4AF37',  // Pure Gold
-          light: '#FFD700',     // Bright Gold
-          dark: '#B8941E',      // Deep Gold
-        },
-        accent: '#D4AF37',  // Luxury Gold
+        accent: '#06b6d4',  // Modern Electric Cyan
         purple: {
-          DEFAULT: '#6D28D9',  // Deep Royal Purple
-          light: '#8B5CF6',
-          dark: '#5B21B6',     // Darker Purple
+          DEFAULT: '#a855f7',  // Vibrant Purple
+          light: '#c084fc',
+          dark: '#9333ea',
         },
-        rose: {
-          DEFAULT: '#E5B8A0',  // Rose Gold
-          light: '#F7C5A8',
-          dark: '#D39A7E',
+        pink: {
+          DEFAULT: '#ec4899',  // Neon Pink
+          light: '#f472b6',
+          dark: '#db2777',
         },
         dark: {
-          100: '#0f0f0f',  // Almost pure black
-          200: '#0A0A0A',  // Deeper black
-          300: '#000000',  // Pure black
+          100: '#0a0e1a',  // Rich dark blue-black
+          200: '#06080f',  // Deeper premium black
+          300: '#020408',  // Near absolute black with hint of blue
         },
       },
       fontFamily: {
@@ -50,7 +45,6 @@ export default {
         'float': 'float 6s ease-in-out infinite',
         'glow': 'glow 2s ease-in-out infinite alternate',
         'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-        'shimmer': 'shimmer 2s linear infinite',
       },
       keyframes: {
         gradient: {
@@ -68,18 +62,14 @@ export default {
           '50%': { transform: 'translateY(-20px)' },
         },
         glow: {
-          '0%': { boxShadow: '0 0 5px #D4AF37, 0 0 10px #D4AF37' },
-          '100%': { boxShadow: '0 0 10px #D4AF37, 0 0 20px #D4AF37, 0 0 30px #D4AF37' },
-        },
-        shimmer: {
-          '0%': { backgroundPosition: '-1000px 0' },
-          '100%': { backgroundPosition: '1000px 0' },
+          '0%': { boxShadow: '0 0 5px #06b6d4, 0 0 10px #06b6d4' },
+          '100%': { boxShadow: '0 0 10px #06b6d4, 0 0 20px #06b6d4, 0 0 30px #06b6d4' },
         },
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
-        'shimmer': 'linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.2), transparent)',
+        'premium-dark': 'linear-gradient(135deg, #020408 0%, #0a0e1a 50%, #06080f 100%)',
       },
       backdropBlur: {
         xs: '2px',
