@@ -8,22 +8,32 @@ export default {
     extend: {
       colors: {
         primary: {
-          50: '#f0f9ff',
-          100: '#e0f2fe',
-          200: '#bae6fd',
-          300: '#7dd3fc',
-          400: '#38bdf8',
-          500: '#0ea5e9',
-          600: '#0284c7',
-          700: '#0369a1',
-          800: '#075985',
-          900: '#0c4a6e',
+          50: '#f0fdff',
+          100: '#ccfbff',
+          200: '#99f6ff',
+          300: '#5eebff',
+          400: '#06b6d4',  // Electric Cyan
+          500: '#0891b2',
+          600: '#0e7490',
+          700: '#155e75',
+          800: '#164e63',
+          900: '#083344',
         },
-        accent: '#00d4ff',
+        accent: '#06b6d4',  // Modern Electric Cyan
+        purple: {
+          DEFAULT: '#a855f7',  // Vibrant Purple
+          light: '#c084fc',
+          dark: '#9333ea',
+        },
+        pink: {
+          DEFAULT: '#ec4899',  // Neon Pink
+          light: '#f472b6',
+          dark: '#db2777',
+        },
         dark: {
-          100: '#1a1a2e',
-          200: '#16213e',
-          300: '#0a0a0f',
+          100: '#0f172a',  // Deeper slate
+          200: '#0a0e1a',  // Almost black
+          300: '#020617',  // Pure dark
         },
       },
       fontFamily: {
@@ -34,6 +44,7 @@ export default {
         'gradient': 'gradient 8s linear infinite',
         'float': 'float 6s ease-in-out infinite',
         'glow': 'glow 2s ease-in-out infinite alternate',
+        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
       },
       keyframes: {
         gradient: {
@@ -51,9 +62,13 @@ export default {
           '50%': { transform: 'translateY(-20px)' },
         },
         glow: {
-          '0%': { boxShadow: '0 0 5px #00d4ff, 0 0 10px #00d4ff' },
-          '100%': { boxShadow: '0 0 10px #00d4ff, 0 0 20px #00d4ff, 0 0 30px #00d4ff' },
+          '0%': { boxShadow: '0 0 5px #06b6d4, 0 0 10px #06b6d4' },
+          '100%': { boxShadow: '0 0 10px #06b6d4, 0 0 20px #06b6d4, 0 0 30px #06b6d4' },
         },
+      },
+      backgroundImage: {
+        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+        'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
       },
       backdropBlur: {
         xs: '2px',
