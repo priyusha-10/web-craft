@@ -28,12 +28,19 @@
 
   /* Premium buttons */
   .btn-primary {
-    @apply relative px-8 py-4 bg-gradient-to-r from-cyan-500 via-purple-500 to-pink-500 rounded-full font-semibold text-white overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-cyan-500/50;
+    @apply relative px-8 py-4 rounded-full font-semibold text-white overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-2xl;
+    background: linear-gradient(to right, #D4AF37, #6D28D9, #E5B8A0);
+    box-shadow: 0 25px 50px -12px rgba(212, 175, 55, 0.6);
+  }
+
+  .btn-primary:hover {
+    box-shadow: 0 25px 50px -12px rgba(212, 175, 55, 0.8);
   }
 
   .btn-primary::before {
     content: '';
-    @apply absolute inset-0 bg-gradient-to-r from-purple-500 via-pink-500 to-orange-500 opacity-0 transition-opacity duration-300;
+    @apply absolute inset-0 opacity-0 transition-opacity duration-300;
+    background: linear-gradient(to right, #FFD700, #8B5CF6, #D4AF37);
   }
 
   .btn-primary:hover::before {
@@ -45,17 +52,27 @@
   }
 
   .btn-secondary {
-    @apply px-8 py-4 border-2 border-cyan-400 rounded-full font-semibold text-cyan-400 hover:bg-cyan-400 hover:text-dark-300 transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-cyan-400/50;
+    @apply px-8 py-4 border-2 rounded-full font-semibold transition-all duration-300 hover:scale-105 hover:shadow-lg;
+    border-color: #D4AF37;
+    color: #D4AF37;
+  }
+
+  .btn-secondary:hover {
+    background-color: #D4AF37;
+    color: #000;
+    box-shadow: 0 10px 15px -3px rgba(212, 175, 55, 0.5);
   }
 
   /* Gradient text */
   .gradient-text {
-    @apply bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-400 bg-clip-text text-transparent;
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(to right, #FFD700, #8B5CF6, #F7C5A8);
   }
 
   /* Animated gradient background */
   .gradient-bg {
-    @apply bg-gradient-to-br from-cyan-500 via-purple-600 to-pink-600 animate-gradient;
+    @apply animate-gradient;
+    background: linear-gradient(135deg, #D4AF37, #5B21B6, #E5B8A0);
     background-size: 200% 200%;
   }
 
